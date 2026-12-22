@@ -11,4 +11,5 @@ sorting-spec: |
   Collaboration & Version Control
   Quality of Life
   Distribution
+  Resources
 ---

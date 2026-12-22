@@ -1,5 +1,5 @@
-This article is mostly a reiteration of [the original fan translation guide](https://steamcommunity.com/app/420530/discussions/2/3598968030055831716/).
-
+This article covers the translation process, and is mostly a reiteration of [the original fan translation guide](https://steamcommunity.com/app/420530/discussions/2/3598968030055831716/).
+See [[Generating Translation Files]] if you're looking on how to generate the translation files themselves.
 
 ## Decide on Language Code
 A "language code" is a short code identifying a language.
