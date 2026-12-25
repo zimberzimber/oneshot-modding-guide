@@ -410,7 +410,7 @@ File.open(out_file, 'w') do |file|
 	lang_code_text = "__CHANGE ME__" if lang_code_text.empty?
 
 	file.puts("# Auto-Generated OneShot Translation Template")
-	file.puts("# For additional info: https://zimberzimber.github.io/oneshot-modding-guide/resources/generating_translation_files.html")
+	file.puts("# Additional info: https://zimberzimber.github.io/oneshot-modding-guide/layers/translation/generating_translation_files.html")
 	file.puts()
 	file.puts('msgid ""')
 	file.puts('msgstr ""')
